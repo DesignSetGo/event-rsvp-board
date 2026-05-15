@@ -1,0 +1,12 @@
+{
+  "manifest_version": 1,
+  "id": "event-rsvp-board",
+  "name": "Event RSVP Board",
+  "description": "A compact event signup board with shared reservation state.",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "isolation": "iframe",
+  "display": { "modes": ["page", "block"], "default": "page" },
+  "permissions": { "read": ["site_info"], "write": [] },
+  "runtime": { "sandbox": "strict", "external_origins": [] }
+}
